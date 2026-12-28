@@ -4,7 +4,7 @@ This repo contains some published charts and other information.
 
 ## Links
 
-- [Invigilator Availability](visualizations/invigilators/invigilator_availability.html)
+- [Invigilator Availability](visualizations/invigilators/invigilator_availability)
 - [Operating hours](visualizations/rooms/operating_hours.md)
     - [BUCH B101](visualizations/rooms/operating_hours#buch-b101)
     - [EOSM 203](visualizations/rooms/operating_hours#eosm-203)
@@ -12,7 +12,7 @@ This repo contains some published charts and other information.
     - [HENN 203](visualizations/rooms/operating_hours#henn-203)
     - [ICCS 014](visualizations/rooms/operating_hours#iccs-014)
     - [ICCS 008](visualizations/rooms/operating_hours#iccs-008)
-- [Booking Rate hours](visualizations/room_booking_rate/room_booking_rate.md)
+- [Booking Rate hours](visualizations/room_booking_rate/room_booking_rate)
     - [BUCH B101](visualizations/room_booking_rate/room_booking_rate#buch-b101)
     - [EOSM 203](visualizations/room_booking_rate/room_booking_rate#eosm-203)
     - [HENN 116](visualizations/room_booking_rate/room_booking_rate#henn-116)
